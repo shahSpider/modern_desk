@@ -1,0 +1,7 @@
+html[data-theme="modern_ui_theme"] {
+
+    .desktop-wrapper {
+        background-color: darkgreen;
+    }
+
+}
